@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!--navigation tab  -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">My Portfolio</h2>
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- hero section -->
+     <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="intro">Hello , I'm</p>
+            <h1>Aysha Khalid</h1>
+        
+            <h3>Mern stack developer and Web designer</h3>
+            <p class="hero-description">
+                I'm a passionate beginner  web developer  who loves  creating beautiful responsive  websites  using HTML and CSS.
+            </p>
+
+            <a href="#projects" class="btn">View my work</a>
+
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="profile picture">
+        </div>
+     </section>
+
+     <section class="about section"id="about">
+
+        <h2 class="section-title">About me</h2>
+
+        <div class="about-content">
+
+            <div class="about-image">
+                <img src="images/profile.jpg" alt="My photograph">
+
+            </div>
+            <div class="about-text">
+
+                <h3>Let me introduce my self</h3>
+
+                <p>
+                    Hello my name is Aysha khalid. 
+                    I am a student  who is interested in web development and designing . 
+                    I enjoy  Learning new technologies  and creating websites.
+                </p>
+
+                <p>
+                    I have started my journey in webdevelopment  and currently learning  HTML and CSS .
+                     My goal  is to become  a proffesional full-stack developer.
+                </p>
+
+                <a href="#contact" class="btn">Contact me</a>
+            </div>
+        </div>
+     </section>
+
+     <!-- skill section -->
+      <section class="skills section" id="skills">
+
+        <h2 class="section-title">My skills</h2>
+
+        <p class="section-description">Technologies and tools  i am currently learning.</p>
+
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>HTML5</h3>
+                <P>Creating the structure of website.</P>
+            </div>
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <P>Designing beautifulwebpages.</P>
+            </div>
+            <div class="skill-card">
+                <h3>Responsive design</h3>
+                <P>Making websites working on all devices.</P>
+            </div>
+            <div class="skill-card">
+                <h3>Flex box</h3>
+                <P>Creating the flexible website layout.</P>
+            </div>
+            <div class="skill-card">
+                <h3>CSS grid</h3>
+                <P>Creating the  structure of grid layout.</P>
+            </div>
+            <div class="skill-card">
+                <h3>Communication</h3>
+                <P>Working and communicating with others.</P>
+            </div>
+        </div>
+
+      </section>
+
+      <!-- project section -->
+       <section class="projects section" id="projects">
+
+        <h2 class="section-title">My projects</h2>
+
+        <p class="section-description">
+            Here are some projects  i have created during my learning journey.
+        </p>
+
+        <div class="projects-container">
+            <!-- project -->
+             <div class="project-card">
+                <img src="images/project.jpg" alt="personal website project">
+
+                <div class="project-info">
+
+                    <h3>Personal website</h3>
+                    <p>
+                        A simple personal website  created using  HTML and CSS  to introduce my self.
+                    </p>
+
+                    <a href="#contact" class="project-btn">View project</a>
+                </div>
+             </div>
+        
+       
+
+    
+      
+            <!-- project -->
+             <div class="project-card">
+                <img src="images/project1.jpg" alt="student registration form">
+
+                <div class="project-info">
+
+                    <h3>Student registration form</h3>
+                    <p>
+                        A Student registration form using HTML and CSS
+                    </p>
+
+                    <a href="#contact" class="project-btn">View project</a>
+                </div>
+             </div>
+        
+       
+
+
+       
+            <!-- project -->
+             <div class="project-card">
+                <img src="images/project2.jpg" alt="product card">
+
+                <div class="project-info">
+
+                    <h3>Product card</h3>
+                    <p>
+                       A responsive product card layout  created using  CSS grid and flex box .
+                    </p>
+
+                    <a href="#contact" class="project-btn">View project</a>
+                </div>
+             </div>
+        </div>
+       </section>
+
+       <!-- contact section -->
+        <section class="contact-section" id="contact">
+            <h2 class="section-title">Contact me</h2>
+            <p class="section-description">Have a question or want to work together ? send me a message.</p>
+
+            <div class="contact-container">
+                <form class="contact-form">
+                    <label for="name">Your name:</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+
+                    <label for="email">Your email</label>
+                    <input type="email" id="email" placeholder="Enter your email"required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" placeholder="Enter subject"required>
+
+                    <label for="message">Your message</label>
+                    <textarea name="message" id="message" rows="5" placeholder="Write your message here...." required></textarea>
+
+                    <button type="submit" class="btn">Send message</button>
+
+                </form>
+            </div>
+
+        </section>
+
+        <!-- footer section -->
+
+        <footer>
+            <h3>My portfolio</h3>
+            <p>Designed and developedby Aysha T</p>
+            <p class="copyright">&copy;2026 My personal portfolio. All rights reserved.</p>
+        </footer>
+</body>
+</html>
